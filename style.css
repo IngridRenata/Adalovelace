@@ -39,6 +39,7 @@ h3 {
     font-size: 22px;
     font-style: italic;
 }
+
 p{
     line-height: 1.5;
     font-size: 20px;
@@ -46,4 +47,28 @@ p{
 
 img {
     width: 100%;
+}
+
+.imagem-pintura {
+    width: 70%;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.foto-infantil {
+    width: 65%;
+    border-color: black, 90%;
+    border-style: solid;
+}
+
+ul {
+    list-style-type: none;
+    line-height: 2;
+    text-align: center;
+}
+
+a{
+    color: #99ffff;    
+    font-weight: 700;
+    text-decoration: none;
 }

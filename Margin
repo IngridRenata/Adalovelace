@@ -1,0 +1,21 @@
+/* Existe 4 tipos de Margin
+
+   1. margin-top: define a margem superior de um elemento.
+   2. margin-right: define a margem direita de um elemento.
+   3. margin-bottom: define a margem inferior de um elemento.
+   4. margin-left: define a margem esquerda de um elemento.
+
+   A propriedade margin pode receber os seguintes valores:
+
+   - length: define uma margem fixa (exemplo: 20px, 2em).
+   - percentage: define a margem em porcentagem do elemento pai (exemplo: 10%).
+   - auto: o navegador calcula a margem. Muito usado para centralizar elementos horizontalmente.
+   - inherit: herda a margem do elemento pai.
+   - 0: remove a margem.
+
+   Exemplo:
+   margin: 10px 15px 20px 25px; 
+   margin: 20px(em cima e embaixo) 15px(direita e esquerda);
+   (margem superior, direita, inferior e esquerda)
+
+*/
