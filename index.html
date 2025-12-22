@@ -9,19 +9,35 @@
 <body>
 
     <H1>Mulheres que fizeram história na tecnologia</H1>
-     <h2>Matemática inglesa</h2>
-     
-     <article>
-          <section class="seção-biografia">
-                <h3>Biografia de Ada Lovelace</h3>
-                     <img src="img/adaPintura.png" alt="Pintura de Ada Lovelace" class="imagem-pintura">
+       
+    <menu class="menu-principal">
+        <nav class="principal">
+                <ul>
+                    <li>
+                     <a  href="#Infância e Juventude">Infância</a>
+                     </li>
 
+                    <li>
+                     <a  href="#Vida pessoal e morte">Vida adulta</a>
+                    </li>
+                
+                    <li>
+                     <a href="#Inovações">Inovações</a>
+                    </li>
+                </ul>
+        </nav>    
+    </menu>
+       
+     <article>
+          <section id="seção-biografia">
+                <h3 class="texto-destaque">Ada Lovelace</h3>
                  <p>Augusta Ada Byron King  - a Condessa de Lovelace - foi uma matemática e escritora que viveu na Inglaterra no século XIX.</p>
                  <p>Filha do famoso poeta Lord Byron, Ada foi responsável por uma revolução no campo das ciências exatas, sendo reconhecida como a primeira programadora, ou seja, a primeira a inventar um algoritmo processado por uma máquina.</p>
-             </section>
+                    <img src="img/adaPintura.png" alt="Pintura de Ada Lovelace" class="imagem-pintura">
+                </section>
              
 
-            <section>
+            <section id="Infância e Juventude">
                  <h2 class="titulo-verde">Infância e Juventude</h2>
                     <img src="img/adaCrianca.png" alt="Foto de Ada Lovelace criança" class="foto-infantil">
 
@@ -36,7 +52,7 @@
 
             </section>
 
-            <section>
+            <section id="Inovações">
                 <img src="img/adaTabela.png" alt="Foto de Ada Lovelace jovem" class="foto-Ada-Tabela">
 
                 <h2 class="titulo-rosa"> Inovações na Matemática</h2>
@@ -48,7 +64,7 @@
                 <p>Assim, ela entra para a história como a primeira programadora, antes mesmo de os computadores serem inventados.</p>
            </section>
 
-           <section>
+           <section id="Vida pessoal e morte">
                 <h2 class="titulo-amarelo">Vida pessoal e morte</h2>    
                 
                 <p>Aos 20 anos Ada se casa em 1835 com William Baron King, com quem teve três filhos: Byron, Anabella e Ralph.</p>
@@ -57,7 +73,7 @@
             </section>
      </article>
 
-     
+
 
      <footer>
         <h3 class="Indicador-pessoas-importantes"> Saiba mais sobre outras personalidades</h3>
@@ -70,6 +86,20 @@
             </ul>
          </nav>
     </footer>
-   
+
+    <section>
+        <h3 class="formulário">Quer saber mais sobre outras mulheres que fizeram história na programação? Deixe seu email!</h3>
+        <form action="eviar-dados" method="post">
+            <div>
+                 <label for="Nome">Nome:</label>
+                 <input type="text" name="usuario_nome" id="Nome" placeholder="Digite seu nome">
+      
+                 <label for="email">E-mail:</label>
+                 <input type="email" name="usuario_email" id="email" placeholder="Digite seu e-mail" required>   
+               
+                 <button>Enviar</button>      
+            </div>  
+        </form>
+   </section>
 </body>
 </html>
